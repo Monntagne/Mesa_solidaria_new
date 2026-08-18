@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Mesa Solidária</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="img/logos/logo.png" />
+    
+  </head>
+  <body class="corpo-login">
+    <header class="cabecalho">
+      <div class="conteiner-navbar">
+        <div class="area-logo">
+          <a href="index.html">
+            <img
+              src="img/logos/MESA SOLIDARIA - LOGO PRINCIPAL.svg"
+              alt="Logo Mesa Solidária"
+              class="imagem-logo"
+            />
+          </a>
+        </div>
+
+        <nav class="menu">
+<a href="index.html" class="item-menu">Início</a>
+          <a href="sobre.html" class="item-menu">Sobre</a>
+          <a href="comoFunciona.html" class="item-menu">Como funciona</a>
+
+          <a href="familia.html" class="item-menu">Famílias</a>
+          <a href="doador.html" class="item-menu">Doador</a>
+          <a href="voluntario.html" class="item-menu">Voluntário</a>
+          <a href="empresaParceira.html" class="item-menu"
+            >Empresas parceiras</a
+          >
+
+          <a href="impacto.html" class="item-menu">Impacto</a>
+          <a href="faq.html" class="item-menu">FAQ</a>
+          <a href="contato.html" class="item-menu">Contato</a>
+        </nav>
+
+       <div class="area-botao">
+      <a class="botao-entrar" href="login.html">Entrar</a>
+
+      <button class="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+    <div class="pagina-login">
+
+      
+      <aside class="painel-esquerdo">
+        <div class="conteudo-esquerdo">
+          <a href="index.html">
+            <img
+              src="img/logos/MESA SOLIDARIA - LOGO PRINCIPAL.svg"
+              alt="Logo Mesa Solidária"
+              class="logo-login"
+            />
+          </a>
+          <div class="divisor-login"></div>
+          <h1 class="slogan-login">
+            Conectando quem pode ajudar a quem precisa
+          </h1>
+          <p class="descricao-login">
+            Juntos construímos uma rede solidária que transforma doações em esperança para famílias.
+          </p>
+        </div>
+      </aside>
+
+      
+      <main class="painel-direito">
+        <div class="caixa-login">
+          <h2 class="titulo-form">Bem-vindo de volta</h2>
+          <p class="subtitulo-form">Selecione seu perfil e acesse sua conta</p>
+
+          
+          <div class="grade-perfis">
+            <button class="cartao-perfil" type="button" data-tipo="beneficiario">
+              <img src="img/logos/logo_beneficiario.png" alt="" class="icone-perfil" />
+              <span>Beneficiário</span>
+            </button>
+            <button class="cartao-perfil" type="button" data-tipo="voluntario">
+              <img src="img/logos/logo_voluntario.png" alt="" class="icone-perfil" />
+              <span>Voluntário</span>
+            </button>
+            <button class="cartao-perfil" type="button" data-tipo="doador">
+              <img src="img/logos/logo_doador.png" alt="" class="icone-perfil" />
+              <span>Doador</span>
+            </button>
+            <button class="cartao-perfil" type="button" data-tipo="ponto_de_coleta">
+              <img src="img/logos/logo_ponto_de_coleta.png" alt="" class="icone-perfil" />
+              <span>Ponto de Coleta</span>
+            </button>
+          </div>
+
+          
+          <div id="formulario-wrapper" class="formulario-wrapper">
+          <form class="formulario-login" action="#" novalidate>
+            <input type="hidden" name="tipo_usuario" id="tipo-usuario" value="" />
+
+            <p id="erro-login" class="mensagem-erro" style="display: none;"></p>
+
+            <div class="campo-login">
+              <label class="rotulo-campo" for="entrada-identificador">E-mail ou CPF</label>
+              <input
+                type="text"
+                id="entrada-identificador"
+                name="identificador"
+                class="entrada-formulario"
+                placeholder="Digite seu e-mail ou CPF"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <div class="campo-login">
+              <label class="rotulo-campo" for="entrada-senha">Senha</label>
+              <input
+                type="password"
+                id="entrada-senha"
+                name="senha"
+                class="entrada-formulario"
+                placeholder="Digite sua senha"
+                autocomplete="current-password"
+                required
+              />
+            </div>
+
+            <button type="submit" class="botao-submit">Entrar</button>
+
+            <div class="links-login">
+              <a href="#" class="link-form">Esqueceu a senha?</a>
+              <a href="#" class="link-form" id="link-cadastro">Criar conta</a>
+            </div>
+          </form>
+          </div>
+
+          
+          <div class="criar-conta-cta">
+            <p>Novo por aqui?</p>
+            <a href="cadastro.html" class="botao-criar-conta">Criar conta</a>
+          </div>
+
+        </div>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
